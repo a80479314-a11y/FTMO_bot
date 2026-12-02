@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "F:\FTMO_Bot\tests\test_core.py", line 193, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "F:\FTMO_Bot\tests\test_core.py", line 183, in main
+    test_no_lookahead()
+    ~~~~~~~~~~~~~~~~~^^
+  File "F:\FTMO_Bot\tests\test_core.py", line 85, in test_no_lookahead
+    assert equal, "признаки H4 зависят от будущих баров"
+           ^^^^^
+AssertionError: признаки H4 зависят от будущих баров

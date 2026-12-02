@@ -1,0 +1,1 @@
+indicators OK: bars=3000, ATR_med=0.00094, H4 rows=3000
